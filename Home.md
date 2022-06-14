@@ -42,6 +42,7 @@ El juego va a ser montado en una app web y cuya idea principal es que los jugado
 -El juego no puede haber iniciado
 -El juego solo iniciara cuando hayan dos jugadores en la sala 
 ```
+```
 * Como Jugador QUIERO desbloquear mejoras estéticas PARA PODER personalizar mi perfil.
 * Criterios de aceptación: 
 - Las mejoras desbloqueadas deben guardarse
