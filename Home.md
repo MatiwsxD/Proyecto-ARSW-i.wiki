@@ -1,6 +1,6 @@
 Welcome to the Proyecto-ARSW-i wiki!
 
-# Nombre por definir 
+# Tic-Taciting
 ## ✒️Autores ✒️
 * **Juan Mateo Mejia**
 
