@@ -72,7 +72,7 @@ El juego va a ser montado en una app web y cuya idea principal es que los jugado
 -En el ranking se debe mostrar cuantas partidas ha jugado, cuantas ha ganado y perdido
 -Los jugadores no podrán modificar estos datos de forma manual
 ```
-
+```
 * Como Jugador QUIERO volver a la pagina principal PARA PODER iniciar una nueva partida.
 * Criterios de aceptación:
 - La sala debe desocuparse una vez se declare un ganador
